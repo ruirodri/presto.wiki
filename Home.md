@@ -1,3 +1,3 @@
 **# Welcome to the presto wiki!!**
 
-![Logo](https://user-images.githubusercontent.com/19194931/124039227-e5699f80-d9d8-11eb-824e-c7e895f16853.png)
+![Logo](https://user-images.githubusercontent.com/19194931/154954318-0dea605f-a42b-40bd-b3b7-edcb0e545310.png)
